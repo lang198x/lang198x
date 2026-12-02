@@ -31,8 +31,11 @@ HuC6280 as modes, [`ca65-cpu-modes.md`](ca65-cpu-modes.md)) and stage 5
   front end lowers to `asm198x-ir`; Asm198x keeps segments, layout and its
   bounded ld65.
 - **The reference decides,** not the old reader. Where the two disagree, the
-  new front end follows ca65, or fixes an obvious ca65 bug under 198x's
-  `reference-bugs-are-fixed-not-copied.md`.
+  new front end follows ca65, bugs included, under 198x's
+  `reference-behaviour-is-copied.md` (2026-12-02, superseding
+  `reference-bugs-are-fixed-not-copied.md`). Only behaviour whose result is
+  not fixed, such as `.sprintf`'s flags read from memory ca65 never set,
+  stays a named deviation.
 - **The freeze holds** (asm198x#940): the old readers get no parity fixes
   while this runs, except correctness bugs that affect learners today.
 
