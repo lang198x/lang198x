@@ -206,19 +206,20 @@ growing code hook becomes a family of its own instead. Each starts in Asm198x,
 by installing the reference and recording its verdicts.
 
 1. **PasmoNext 0.1.3,** the first profile and the stage 2 gate. The curriculum
-   builds with it, and Asm198x's verdicts for its `pasmo` and `pasmonext`
-   dialect names came from it.
+   builds with it, and Asm198x's `pasmonext` verdicts came from it.
 2. **SjASMPlus,** which migrates from Asm198x's existing front end.
-3. **sjasm** (0.39, Konamiman's fork), from the MSX scene and used by SGDK.
+3. **Julian Albo's Pasmo 0.5.x,** the common upstream, and what Asm198x's
+   `pasmo` dialect names. Asm198x refuses `pasmo` until its verdicts are
+   recorded, so it follows the SjASMPlus move.
+4. **sjasm** (0.39, Konamiman's fork), from the MSX scene and used by SGDK.
    Asm198x treats `sjasm` as an alias for SjASMPlus today, so it needs its own
    reference binary.
-4. **RASM,** the Amstrad CPC scene's assembler.
-5. **z88dk's z80asm,** the assembler behind a toolkit for more than a hundred
+5. **RASM,** the Amstrad CPC scene's assembler.
+6. **z88dk's z80asm,** the assembler behind a toolkit for more than a hundred
    Z80 machines.
-6. **Nestor80,** which accepts MACRO-80 source, the period standard on CP/M
+7. **Nestor80,** which accepts MACRO-80 source, the period standard on CP/M
    and MSX.
-7. **zmac,** from the TRS-80 scene, with modes for older assemblers.
-8. **Julian Albo's Pasmo 0.5.x,** the common upstream.
+8. **zmac,** from the TRS-80 scene, with modes for older assemblers.
 9. **zasm,** with ZX80 and ZX81 output. Its C-style `#` directives may need a
    family of their own.
 10. **WLA-DX,** one syntax across a dozen CPUs. Like ca65, it is likely a
@@ -529,3 +530,9 @@ Stop and reread this record if anyone proposes to:
   version 0.1.3 here; "Pasmo" means only Julian Albo's original. Asm198x's
   `pasmo` and `pasmonext` dialect names both mean PasmoNext 0.1.3, for a Z80
   and a Z80N target. The earlier entries' wording is unchanged.
+- **3 December 2026.** Asm198x's `pasmo` named the wrong tool. PasmoNext 0.1.3
+  has no plain-Z80 mode, so Steve decided `pasmo` means Julian Albo's Pasmo
+  and `pasmonext` alone means PasmoNext, under 198x's
+  [`pasmo-means-albos-pasmo.md`](https://github.com/stevehill1981/198x/blob/main/decisions/pasmo-means-albos-pasmo.md).
+  Pasmo moved from eighth to third on the roadmap, after SjASMPlus. The 23
+  October entry keeps its wording as history.
