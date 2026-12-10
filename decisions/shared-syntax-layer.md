@@ -532,6 +532,6 @@ Stop and reread this record if anyone proposes to:
   and a Z80N target. The earlier entries' wording is unchanged.
 - **3 December 2026.** Asm198x's `pasmo` named the wrong tool. PasmoNext 0.1.3
   has no plain-Z80 mode, so Steve decided `pasmo` means Julian Albo's Pasmo
-  and `pasmonext` alone means PasmoNext, under the umbrella's decision *`pasmo` means Julian Albo's Pasmo* (private).
+  and `pasmonext` alone means PasmoNext, under the 198x family's decision *`pasmo` means Julian Albo's Pasmo* (private).
   Pasmo moved from eighth to third on the roadmap, after SjASMPlus. The 23
   October entry keeps its wording as history.
