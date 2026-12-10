@@ -6,7 +6,7 @@ Stages 4 and 5 are in [`ca65-cpu-modes.md`](ca65-cpu-modes.md).
 **Binding records:** this repository's
 [shared syntax layer decision](../../decisions/shared-syntax-layer.md) and
 198x's
-[assembly source layer decision](https://github.com/stevehill1981/198x/blob/main/decisions/assembly-source-layer-moves-to-lang198x.md),
+assembly source layer decision (the umbrella's decision *The assembly source layer moves to Lang198x*, private),
 stage 3.
 
 Build `lang198x/ca65` for the CPUs Asm198x's main ca65 reader covers, and
