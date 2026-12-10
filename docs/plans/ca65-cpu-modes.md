@@ -6,7 +6,7 @@ plan of its own; see *Stage 5* at the end.
 **Binding records:** this repository's
 [shared syntax layer decision](../../decisions/shared-syntax-layer.md) and
 198x's
-[assembly source layer decision](https://github.com/stevehill1981/198x/blob/main/decisions/assembly-source-layer-moves-to-lang198x.md),
+assembly source layer decision (the umbrella's decision *The assembly source layer moves to Lang198x*, private),
 stage 4.
 
 Stage 3 ([`ca65-front-end.md`](ca65-front-end.md)) moved Asm198x's main ca65
