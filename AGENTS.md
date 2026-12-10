@@ -2,7 +2,7 @@
 
 Read [PRINCIPLES.md](PRINCIPLES.md), MANIFESTO.md and PRACTICE.md. Follow the
 [org context](https://github.com/lang198x/.github/blob/main/AGENTS.md) and
-the umbrella's decision *Lang198x owns language analysis and language services* (private; not part of this repository).
+the 198x family's decision *Lang198x owns language analysis and language services* (private; not part of this repository).
 
 This is the coordination/research hub. The AMOS implementation, current corpus,
 plans and per-language decisions live in https://github.com/lang198x/amos.
