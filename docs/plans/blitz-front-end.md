@@ -133,6 +133,7 @@ Each step is a pull request and a release.
    macros and conditional compiling.
 4. **Commands.** Check the number and type of values from the library tables.
 5. **Blitz Basic 2.** A reader for saved programs in Format198x, then the profile.
+   See [Reading Blitz Basic 2](blitz-basic-2.md).
 
 The language server could use step 1 for colour and hover, and step 3 for errors and an
 outline.
