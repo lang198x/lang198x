@@ -35,23 +35,24 @@ before the parser relies on it.
 follows it. `Printer` is one name, where AMOS reads `Print` and a variable.
 
 **Operators have an order of their own.** Those on the same row are worked out from
-left to right. Both compilers have the same order.
+left to right. Both compilers have the same order, and AmiBlitz 3.15.0 followed it when we
+tried it on 2026-12-28.
 
 | Worked out | Operators |
 | --- | --- |
 | First | `BitTst`, `BitSet`, `BitClr`, `BitChg` |
 | | `^` |
 | | `LSL`, `ASL`, `LSR`, `ASR`. AmiBlitz 3 adds `<<`, `>>`, `ROL` and `ROR` |
-| | `&`, <code>&#124;</code>, `Mod` |
+| | `&`, <code>&#124;</code>, `MOD` |
 | | `*`, `/` |
 | | `+`, `-` |
 | | `=`, `<>`, `<`, `<=`, `>`, `>=` |
-| Last | `And`, `Or`, `EOr` |
+| Last | `AND`, `OR`, `EOR` |
 
-So `&` comes before `*`, but `And` comes after `=`. In both compilers, `=<` seems to
-mean "not equal" and not "less than or equal", while `=>` means what it says. The
-AmiBlitz 3 package itself uses `=<` in five places, so `check` could point
-out a real trap there. It needs a trial first of all.
+So `&` comes before `*`, but `AND` comes after `=`. AmiBlitz 3 knows `AND`, `OR`, `EOR`,
+`MOD` and `NOT` only in capitals. `=<` means "not equal" and not "less than or equal",
+while `=>` means what it says. The AmiBlitz 3 package itself uses `=<` in five places, so
+`check` could point out a real trap there.
 
 **Commands come from libraries.** A command library adds its own words, and a program
 can only use those that are installed. The parser needs a list of libraries, and not
@@ -148,8 +149,8 @@ outline.
 ## Risks
 
 - **AmiBlitz 3 needs a large Amiga.** It asks for a 68020, 8 MB of memory and
-  Workbench 2.04 or later. We have not yet run it in Emu198x. If it does not run there,
-  that is a bug to fix first, or trials wait.
+  Workbench 2.04 or later. Its compiler ran in Emu198x on 2026-12-28, on an A1200 with 8 MB
+  of extra memory. The released emulator has no option for that memory yet.
 - **The programs were not all written to compile.** Some are old or unfinished. We
   need to compile a sample before treating a failure as our bug.
 - **The library format is not studied yet.** If the tables are hard to extract, step 1
