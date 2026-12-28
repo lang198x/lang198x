@@ -1,6 +1,6 @@
 # Reading Blitz Basic 2
 
-**Status:** proposed, 2026-12-28. Nothing here is built.
+**Status:** accepted, 2026-12-28.
 
 This is step 5 of [Reading Blitz source](blitz-front-end.md). It would read programs
 saved by Blitz Basic 2, the 1990s original, and check them against its own rules.
