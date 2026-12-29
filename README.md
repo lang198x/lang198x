@@ -2,13 +2,15 @@
 
 Language analysis and language services for vintage programming languages.
 AMOS comes first, including its product versions, release differences and
-extensions. Blitz has its own parser in [lang198x/blitz](https://github.com/lang198x/blitz).
+extensions. Blitz has its own parser in [lang198x/blitz](https://github.com/lang198x/blitz),
+and the ACME assembler in [lang198x/acme](https://github.com/lang198x/acme).
 
 **The first AMOS language kit lives in [amos](https://github.com/lang198x/amos).**
 It provides a bounded Rust parser/checker and distributable TextMate highlighting
 for Shiki and VS Code. Its coverage document distinguishes implemented source
-forms from original-runtime compatibility. Native files, LSP and compilation
-remain follow-on work.
+forms from original-runtime compatibility. It reads saved programs too,
+and the [language server](https://github.com/lang198x/lsp) uses it in editors.
+Compilation remains follow-on work.
 
 This repository is the coordination and research hub. Language implementations
 live in separate repositories, with language-specific ASTs and small interfaces
