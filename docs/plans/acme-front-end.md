@@ -1,6 +1,6 @@
 # Plan: the ACME front end
 
-**Status:** Proposed, 2026-12-29. Nothing here is built.
+**Status:** Accepted, 2026-12-29. Steps 1 and 2 are under way.
 
 **Binding records:** this repository's
 [shared syntax layer decision](../../decisions/shared-syntax-layer.md), and stage 6 of the
