@@ -2,7 +2,7 @@
 
 Language analysis and language services for vintage programming languages.
 AMOS comes first, including its product versions, release differences and
-extensions. Blitz follows through its own investigation.
+extensions. Blitz has its own parser in [lang198x/blitz](https://github.com/lang198x/blitz).
 
 **The first AMOS language kit lives in [amos](https://github.com/lang198x/amos).**
 It provides a bounded Rust parser/checker and distributable TextMate highlighting

@@ -1,6 +1,16 @@
 # Reading Blitz Basic 2
 
-**Status:** accepted, 2026-12-28.
+**Status:** finished, 2026-12-29. The reader is `format198x-commodore-amiga-blitz` 0.1.0, and
+the rest is in `lang198x-blitz` 0.1.6. The text below is the plan as it was accepted.
+
+| Checked against | Result |
+| --- | --- |
+| 1,509 small programs compiled in Blitz Basic 2.10 | The parser accepts 771 of the 772 that 2.10 accepted, and misses 112 of the 737 that it refused |
+| 239 public programs, read as saved | No text lost. 8 have something invalid |
+
+**Programs that call their own procedures may need `RunErrsOff` first.** On our copies of
+version 2.10, the debugger file is older than the debug library, so a program stops at its
+first call while the debugger is on.
 
 This is step 5 of [Reading Blitz source](blitz-front-end.md). It would read programs
 saved by Blitz Basic 2, the 1990s original, and check them against its own rules.
