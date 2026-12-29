@@ -1,6 +1,17 @@
 # Reading Blitz source
 
-**Status:** accepted, 2026-12-28. The work is in [lang198x/blitz](https://github.com/lang198x/blitz).
+**Status:** finished, 2026-12-29, in `lang198x-blitz` 0.1.6. The work is in
+[lang198x/blitz](https://github.com/lang198x/blitz), and the text below is the plan as it was
+accepted.
+
+| Checked against | Result |
+| --- | --- |
+| 857 small programs compiled in AmiBlitz 3.15.0 | It accepts 433 of the 436 that AmiBlitz 3 accepted, and misses 67 of the 421 that it refused |
+| 1,096 programs that come with AmiBlitz 3 | No text lost. 82 have something invalid, mostly C headers that were never fully converted |
+| Blitz Basic 2.10 | See [Reading Blitz Basic 2](blitz-basic-2.md) |
+
+It does not check assembly, whether a variable, type or array exists, or whether a number is
+too big.
 
 A `lang198x-blitz` crate would read Blitz programs into the shared syntax tree, as
 `lang198x-amos` does for AMOS. It would report what is wrong and what it does not
@@ -151,7 +162,7 @@ outline.
 
 - **AmiBlitz 3 needs a large Amiga.** It asks for a 68020, 8 MB of memory and
   Workbench 2.04 or later. Its compiler ran in Emu198x on 2026-12-28, on an A1200 with 8 MB
-  of extra memory. The released emulator has no option for that memory yet.
+  of extra memory, which `--fast-ram 8M` now adds.
 - **The programs were not all written to compile.** Some are old or unfinished. We
   need to compile a sample before treating a failure as our bug.
 - **The library format is not studied yet.** If the tables are hard to extract, step 1
